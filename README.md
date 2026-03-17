@@ -1,6 +1,6 @@
 # ArduPilot PID Altitude Controller
 
-PID altitude controller for ArduPilot drones with Gazebo simulation.
+PID altitude controller for ArduPilot drones with Gazebo simulation. Custom mission.
 
 ## Usage
 
